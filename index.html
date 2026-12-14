@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC Optimizer — подбор игрового ПК</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">P</span> PC<span>Optimizer</span></a>
+    <nav><a href="#builder">Подбор ПК</a><a href="#how">Как это работает</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> УМНЫЙ ПОДБОР КОМПЛЕКТУЮЩИХ</div>
+        <h1>Твой игровой ПК.<br><em>В рамках бюджета.</em></h1>
+        <p>Укажи сумму — алгоритм подберёт сбалансированную сборку с учётом совместимости комплектующих.</p>
+        <a class="primary-link" href="#builder">Подобрать компьютер <b>↘</b></a>
+      </div>
+      <div class="hero-art">
+        <div class="orb"></div>
+        <div class="pc-case">
+          <div class="case-glass"><div class="fan fan-one"></div><div class="fan fan-two"></div><div class="gpu-line"></div></div>
+          <div class="case-front"></div>
+          <div class="case-foot"></div>
+        </div>
+        <div class="art-label">BUILD YOUR<br>PERFORMANCE</div>
+      </div>
+    </section>
+
+    <section class="builder section" id="builder">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 / КОНФИГУРАТОР</div><h2>Собери свой бюджет</h2></div>
+        <p>Мы найдём наиболее производительную сборку<br>из учебного каталога комплектующих.</p>
+      </div>
+      <div class="budget-panel">
+        <label for="budget">ТВОЙ БЮДЖЕТ</label>
+        <div class="budget-input-wrap"><input id="budget" type="number" min="25000" max="200000" step="1000" value="70000"><span>₽</span></div>
+        <input id="budgetRange" type="range" min="25000" max="200000" step="1000" value="70000">
+        <div class="range-labels"><span>25 000 ₽</span><span>200 000 ₽</span></div>
+        <button id="buildBtn">Подобрать оптимальную сборку <span>→</span></button>
+        <p class="hint">* Цены и характеристики в каталоге демонстрационные — для школьного проекта.</p>
+      </div>
+      <div id="result" class="result hidden" aria-live="polite"></div>
+    </section>
+
+    <section class="how section" id="how">
+      <div class="eyebrow">02 / ПРИНЦИП РАБОТЫ</div>
+      <h2>Математика помогает<br>собрать лучше.</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Ввод бюджета</h3><p>Пользователь задаёт максимальную сумму, которую готов потратить.</p></article>
+        <article><span>02</span><h3>Перебор вариантов</h3><p>Алгоритм проверяет разные комбинации деталей и исключает несовместимые.</p></article>
+        <article><span>03</span><h3>Оптимальный результат</h3><p>Среди сборок в пределах бюджета выбирается вариант с наибольшим условным баллом производительности.</p></article>
+      </div>
+      <div class="formula"><div class="formula-label">МОДЕЛЬ ОПТИМИЗАЦИИ</div><div class="formula-main">max <i>P</i>(x) &nbsp; при условии &nbsp; <i>C</i>(x) ≤ B</div><p>P — условная производительность · C — стоимость сборки · B — бюджет пользователя</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-icon">P</span> PC<span>Optimizer</span></a><span>Учебный проект по алгебре · 2026</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
